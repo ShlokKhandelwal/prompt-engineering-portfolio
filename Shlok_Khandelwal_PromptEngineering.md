@@ -1,8 +1,10 @@
 # Prompt Engineering Portfolio
 
-Name: Shlok Khandelwal
-Date: June 8, 2026
-LLM Used: ChatGPT-5
+Name: Shlok Khandelwal  
+Date: June 8, 2026  
+LLM Used: ChatGPT-5  
+
+---
 
 ## Introduction
 
